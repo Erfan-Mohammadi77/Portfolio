@@ -19,8 +19,7 @@ Personal portfolio, résumé and project showcase, in Persian, English and Germa
 ## About
 
 This repository is the source of [erfanmohammadi.ir](https://erfanmohammadi.ir), the personal site of
-**Erfan Mohammadi (عرفان محمدی)**, a backend developer from Tehran with 5+ years of experience
-building enterprise software: ERP modules, REST APIs, SQL Server databases and AI features.
+**Erfan Mohammadi (عرفان محمدی)**, a backend developer from Tehran who's been building enterprise software professionally since July 2022: ERP modules, REST APIs, SQL Server databases and AI features.
 
 The site presents:
 
